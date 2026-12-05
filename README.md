@@ -40,6 +40,3 @@ This project implements an ETL (Extract, Transform, Load) pipeline using Python 
 3. Configure your MySQL database connection.
 4. Open the Jupyter Notebook.
 5. Execute all cells.
-
-## Author
-Jayesh Koli
